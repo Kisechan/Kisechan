@@ -58,11 +58,11 @@ Hello, here is **Kisechan**!
 
 Here are my latest [blog](https://blog.kisechan.space/) posts:
 
-<!-- BLOG-POST-LIST:START --><li> 💎 <a href="https://kscn.uk/blog/2026/cometa/">Κομήτης 的历史和思维，若能成为彗星</a> | 🗓 <b>2026-11-23</b> </li>
+<!-- BLOG-POST-LIST:START --><li> 💎 <a href="https://kscn.uk/blog/2026/posix-xbd/">POSIX 标准阅读（1）：XBD-1</a> | 🗓 <b>2026-12-17</b> </li>
+<li> 🎀 <a href="https://kscn.uk/blog/2026/cometa/">Κομήτης 的历史和思维，若能成为彗星</a> | 🗓 <b>2026-11-23</b> </li>
 <li> 🎀 <a href="https://kscn.uk/blog/2026/cloudflare-dns/">Cloudflare 文档学习：DNS</a> | 🗓 <b>2026-11-22</b> </li>
-<li> 🎀 <a href="https://kscn.uk/blog/2026/starry-and-voyage-1977/">星空和 Voyage 1977</a> | 🗓 <b>2026-11-20</b> </li>
-<li> 🎈 <a href="https://kscn.uk/blog/2026/reinforcement-learning/">强化学习概述：复习一些经典算法</a> | 🗓 <b>2026-11-14</b> </li>
-<li> 🎁 <a href="https://kscn.uk/blog/2026/dreaming-live/">“正确”的理想的，我的生活</a> | 🗓 <b>2026-11-13</b> </li>
+<li> 🎈 <a href="https://kscn.uk/blog/2026/starry-and-voyage-1977/">星空和 Voyage 1977</a> | 🗓 <b>2026-11-20</b> </li>
+<li> 🎁 <a href="https://kscn.uk/blog/2026/reinforcement-learning/">强化学习概述：复习一些经典算法</a> | 🗓 <b>2026-11-14</b> </li>
 <!-- BLOG-POST-LIST:END -->
 
 ## Reach Me :loudspeaker:
