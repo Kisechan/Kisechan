@@ -15,12 +15,12 @@ const (
 	fontMono = `'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`
 )
 
-// RenderProfileSVG generates the main flat editorial profile & metrics SVG (640x392).
+// RenderProfileSVG generates the main flat editorial profile & metrics SVG (640x430).
 // Designed with zero nested cards and zero capsule badges, synced to kscn.uk's purple palette.
 func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.Theme) string {
 	const (
 		width  = 640
-		height = 392
+		height = 430
 	)
 
 	var b strings.Builder
@@ -29,24 +29,24 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 
 	// Top editorial hairline + purple accent rule
 	fmt.Fprintf(&b, `  <line x1="0" y1="1" x2="%d" y2="1" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
-	fmt.Fprintf(&b, `  <rect x="0" y="0" width="52" height="2.5" fill="%s"/>`+"\n", theme.Accent)
+	fmt.Fprintf(&b, `  <rect x="0" y="0" width="56" height="2.5" fill="%s"/>`+"\n", theme.Accent)
 
 	// Header row: KISECHAN // METRICS   UPDATED YYYY-MM-DD
-	fmt.Fprintf(&b, `  <text x="0" y="28" font-family="%s" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="%s">%s<tspan fill="%s" font-weight="400"> // %s</tspan></text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="0" y="30" font-family="%s" font-size="14" font-weight="700" letter-spacing="1.6" fill="%s">%s<tspan fill="%s" font-weight="400"> // %s</tspan></text>`+"\n",
 		fontMono, theme.Accent, html.EscapeString(cfg.HeaderTitle), theme.Muted, html.EscapeString(cfg.HeaderSubtitle))
-	fmt.Fprintf(&b, `  <text x="%d" y="28" text-anchor="end" font-family="%s" font-size="10.5" letter-spacing="0.8" fill="%s">UPDATED %s</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="%d" y="30" text-anchor="end" font-family="%s" font-size="12" letter-spacing="0.8" fill="%s">UPDATED %s</text>`+"\n",
 		width, fontMono, theme.Muted, m.UpdatedAt.Format("2006-01-02"))
 
 	// Concise identity lines (flat typography, no badges)
-	fmt.Fprintf(&b, `  <text x="0" y="64" font-family="%s" font-size="17" font-weight="600" fill="%s">%s</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="0" y="68" font-family="%s" font-size="20" font-weight="600" fill="%s">%s</text>`+"\n",
 		fontSans, theme.Heading, html.EscapeString(cfg.Affiliation))
-	fmt.Fprintf(&b, `  <text x="0" y="88" font-family="%s" font-size="13.5" font-weight="400" fill="%s">%s</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="0" y="95" font-family="%s" font-size="15.5" font-weight="400" fill="%s">%s</text>`+"\n",
 		fontSans, theme.Text, html.EscapeString(cfg.Interests))
-	fmt.Fprintf(&b, `  <text x="0" y="112" font-family="%s" font-size="12" font-weight="400" fill="%s">%s</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="0" y="121" font-family="%s" font-size="13.5" font-weight="400" fill="%s">%s</text>`+"\n",
 		fontMono, theme.Muted, html.EscapeString(cfg.StackLine))
 
 	// Hairline divider
-	fmt.Fprintf(&b, `  <line x1="0" y1="134" x2="%d" y2="134" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
+	fmt.Fprintf(&b, `  <line x1="0" y1="144" x2="%d" y2="144" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
 
 	// 4-column open editorial metrics (no inner boxes)
 	type kpi struct {
@@ -57,38 +57,38 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 	}
 	kpis := []kpi{
 		{label: "TOTAL STARS", value: formatNumber(m.TotalStars), accent: false, x: 0},
-		{label: "COMMITS (ONE YEAR)", value: formatNumber(m.Commits1Y), accent: true, x: 152},
+		{label: "COMMITS (ONE YEAR)", value: formatNumber(m.Commits1Y), accent: true, x: 146},
 		{label: "PRS & REVIEWS", value: formatNumber(m.PRsAndReviews), accent: false, x: 356},
 		{label: "CONTRIBUTED", value: formatNumber(m.ContributedTo), accent: false, x: 516},
 	}
 
 	// Subtle vertical guide ticks between KPI columns
-	for _, xTick := range []int{134, 338, 498} {
-		fmt.Fprintf(&b, `  <line x1="%d" y1="156" x2="%d" y2="206" stroke="%s" stroke-width="1"/>`+"\n", xTick, xTick, theme.Hairline)
+	for _, xTick := range []int{130, 340, 500} {
+		fmt.Fprintf(&b, `  <line x1="%d" y1="166" x2="%d" y2="222" stroke="%s" stroke-width="1"/>`+"\n", xTick, xTick, theme.Hairline)
 	}
 	for _, item := range kpis {
 		valColor := theme.Heading
 		if item.accent {
 			valColor = theme.Accent
 		}
-		fmt.Fprintf(&b, `  <text x="%d" y="166" font-family="%s" font-size="10" font-weight="600" letter-spacing="1.0" fill="%s">%s</text>`+"\n",
+		fmt.Fprintf(&b, `  <text x="%d" y="178" font-family="%s" font-size="11" font-weight="600" letter-spacing="0.9" fill="%s">%s</text>`+"\n",
 			item.x, fontMono, theme.Muted, html.EscapeString(item.label))
-		fmt.Fprintf(&b, `  <text x="%d" y="202" font-family="%s" font-size="27" font-weight="600" fill="%s">%s</text>`+"\n",
+		fmt.Fprintf(&b, `  <text x="%d" y="218" font-family="%s" font-size="31" font-weight="600" fill="%s">%s</text>`+"\n",
 			item.x, fontSans, valColor, html.EscapeString(item.value))
 	}
 
 	// Hairline divider
-	fmt.Fprintf(&b, `  <line x1="0" y1="226" x2="%d" y2="226" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
+	fmt.Fprintf(&b, `  <line x1="0" y1="244" x2="%d" y2="244" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
 
 	// Top Languages header
-	fmt.Fprintf(&b, `  <text x="0" y="250" font-family="%s" font-size="10" font-weight="600" letter-spacing="1.1" fill="%s">TOP LANGUAGES</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="0" y="269" font-family="%s" font-size="11" font-weight="600" letter-spacing="1.0" fill="%s">TOP LANGUAGES</text>`+"\n",
 		fontMono, theme.Muted)
-	fmt.Fprintf(&b, `  <text x="%d" y="250" text-anchor="end" font-family="%s" font-size="10" letter-spacing="0.6" fill="%s">OWNED &amp; ORG REPOS</text>`+"\n",
+	fmt.Fprintf(&b, `  <text x="%d" y="269" text-anchor="end" font-family="%s" font-size="11" letter-spacing="0.6" fill="%s">OWNED &amp; ORG REPOS</text>`+"\n",
 		width, fontMono, theme.Muted)
 
-	// Flat 4px stacked language bar (sharp, no pill rounding)
-	barY := 264
-	barH := 4
+	// Flat 5px stacked language bar (sharp, no pill rounding)
+	barY := 284
+	barH := 5
 	fmt.Fprintf(&b, `  <rect x="0" y="%d" width="%d" height="%d" fill="%s"/>`+"\n", barY, width, barH, theme.BarTrack)
 
 	var shownPct float64
@@ -123,12 +123,11 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 	}
 
 	// 2-column x 4-row Swiss ledger for Top 8 languages (name + code size + share)
-	// Subtle vertical center divider between the two columns
-	fmt.Fprintf(&b, `  <line x1="320" y1="284" x2="320" y2="372" stroke="%s" stroke-width="1"/>`+"\n", theme.Hairline)
+	fmt.Fprintf(&b, `  <line x1="320" y1="306" x2="320" y2="408" stroke="%s" stroke-width="1"/>`+"\n", theme.Hairline)
 
 	colStart := []int{0, 340}
 	colEnd := []int{300, 640}
-	rowYs := []int{294, 318, 342, 366}
+	rowYs := []int{319, 347, 375, 403}
 
 	for i, lang := range m.TopLanguages {
 		if i >= 8 {
@@ -140,25 +139,25 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 		xEnd := colEnd[col]
 		y := rowYs[row]
 
-		fmt.Fprintf(&b, `  <rect x="%d" y="%d" width="7" height="7" fill="%s"/>`+"\n",
-			x0, y-7, html.EscapeString(lang.Color))
-		fmt.Fprintf(&b, `  <text x="%d" y="%d" font-family="%s" font-size="12" font-weight="500" fill="%s">%s</text>`+"\n",
-			x0+14, y, fontSans, theme.Text, html.EscapeString(lang.Name))
-		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="11" fill="%s">%s</text>`+"\n",
-			xEnd-56, y, fontMono, theme.Muted, html.EscapeString(formatBytes(lang.Bytes)))
-		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="11.5" font-weight="500" fill="%s">%.1f%%</text>`+"\n",
+		fmt.Fprintf(&b, `  <rect x="%d" y="%d" width="8" height="8" fill="%s"/>`+"\n",
+			x0, y-8, html.EscapeString(lang.Color))
+		fmt.Fprintf(&b, `  <text x="%d" y="%d" font-family="%s" font-size="13.5" font-weight="500" fill="%s">%s</text>`+"\n",
+			x0+16, y, fontSans, theme.Text, html.EscapeString(lang.Name))
+		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="12.5" fill="%s">%s</text>`+"\n",
+			xEnd-64, y, fontMono, theme.Muted, html.EscapeString(formatBytes(lang.Bytes)))
+		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="13" font-weight="500" fill="%s">%.1f%%</text>`+"\n",
 			xEnd, y, fontMono, theme.Text, lang.Percent)
 	}
 
 	// Bottom editorial hairline
-	fmt.Fprintf(&b, `  <line x1="0" y1="388" x2="%d" y2="388" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
+	fmt.Fprintf(&b, `  <line x1="0" y1="426" x2="%d" y2="426" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
 	b.WriteString("</svg>\n")
 	return b.String()
 }
 
 // RenderLinkSVG renders a flat typographic inline link SVG in kscn.uk's purple link style (no capsule, no border).
 func RenderLinkSVG(item config.LinkItem, theme config.Theme) string {
-	const height = 24
+	const height = 28
 	w := item.Width
 
 	var b strings.Builder
@@ -167,11 +166,11 @@ func RenderLinkSVG(item config.LinkItem, theme config.Theme) string {
 
 	textX := 0
 	if item.LeadSep {
-		fmt.Fprintf(&b, `  <text x="2" y="16" font-family="%s" font-size="12" fill="%s">/</text>`+"\n", fontMono, theme.Separator)
-		textX = 16
+		fmt.Fprintf(&b, `  <text x="2" y="19" font-family="%s" font-size="13.5" fill="%s">/</text>`+"\n", fontMono, theme.Separator)
+		textX = 18
 	}
 
-	fmt.Fprintf(&b, `  <text x="%d" y="16" font-family="%s" font-size="12.5" font-weight="500" fill="%s">`, textX, fontSans, theme.Link)
+	fmt.Fprintf(&b, `  <text x="%d" y="19" font-family="%s" font-size="14.5" font-weight="500" fill="%s">`, textX, fontSans, theme.Link)
 	if item.Prefix != "" {
 		fmt.Fprintf(&b, `<tspan font-weight="400" fill="%s">%s</tspan>`, theme.Muted, html.EscapeString(item.Prefix))
 	}

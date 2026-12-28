@@ -117,14 +117,14 @@ func DefaultLinks() (blogCallout LinkItem, links []LinkItem) {
 		Label:  "kscn.uk/blog",
 		URL:    "https://kscn.uk/blog",
 		Trail:  "↗",
-		Width:  232,
+		Width:  268,
 	}
 	links = []LinkItem{
-		{ID: "link-home", Label: "kscn.uk", URL: "https://kscn.uk", Width: 48, LeadSep: false},
-		{ID: "link-x", Label: "X", URL: "https://x.com/Kiseplatinyl", Width: 28, LeadSep: true},
-		{ID: "link-telegram", Label: "Telegram", URL: "https://t.me/kiseplatinyl", Width: 72, LeadSep: true},
-		{ID: "link-zhihu", Label: "Zhihu", URL: "https://www.zhihu.com/people/kisechan", Width: 50, LeadSep: true},
-		{ID: "link-email", Label: "akarin@kscn.uk", URL: "mailto:akarin@kscn.uk", Width: 112, LeadSep: true},
+		{ID: "link-home", Label: "kscn.uk", URL: "https://kscn.uk", Width: 56, LeadSep: false},
+		{ID: "link-x", Label: "X", URL: "https://x.com/Kiseplatinyl", Width: 32, LeadSep: true},
+		{ID: "link-telegram", Label: "Telegram", URL: "https://t.me/kiseplatinyl", Width: 82, LeadSep: true},
+		{ID: "link-zhihu", Label: "Zhihu", URL: "https://www.zhihu.com/people/kisechan", Width: 58, LeadSep: true},
+		{ID: "link-email", Label: "akarin@kscn.uk", URL: "mailto:akarin@kscn.uk", Width: 128, LeadSep: true},
 	}
 	return blogCallout, links
 }

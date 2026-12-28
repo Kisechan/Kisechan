@@ -1,68 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="392" viewBox="0 0 640 392" role="img" aria-label="KISECHAN GitHub Metrics">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-label="KISECHAN GitHub Metrics">
   <line x1="0" y1="1" x2="640" y2="1" stroke="#E4DFEC" stroke-width="1"/>
-  <rect x="0" y="0" width="52" height="2.5" fill="#5C3093"/>
-  <text x="0" y="28" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#5C3093">KISECHAN<tspan fill="#5D6370" font-weight="400"> // METRICS</tspan></text>
-  <text x="640" y="28" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8" fill="#5D6370">UPDATED 2026-12-28</text>
-  <text x="0" y="64" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#121212">JLU SE &#39;23 → SJTU SAI &#39;27</text>
-  <text x="0" y="88" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#22272A">Embodied Intelligence, Multimodal Learning, Systems</text>
-  <text x="0" y="112" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="400" fill="#5D6370">Rust  /  Go  /  TypeScript  /  Python  /  Typst</text>
-  <line x1="0" y1="134" x2="640" y2="134" stroke="#E4DFEC" stroke-width="1"/>
-  <line x1="134" y1="156" x2="134" y2="206" stroke="#E4DFEC" stroke-width="1"/>
-  <line x1="338" y1="156" x2="338" y2="206" stroke="#E4DFEC" stroke-width="1"/>
-  <line x1="498" y1="156" x2="498" y2="206" stroke="#E4DFEC" stroke-width="1"/>
-  <text x="0" y="166" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.0" fill="#5D6370">TOTAL STARS</text>
-  <text x="0" y="202" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#121212">178</text>
-  <text x="152" y="166" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.0" fill="#5D6370">COMMITS (ONE YEAR)</text>
-  <text x="152" y="202" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#5C3093">1,275</text>
-  <text x="356" y="166" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.0" fill="#5D6370">PRS &amp; REVIEWS</text>
-  <text x="356" y="202" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#121212">46</text>
-  <text x="516" y="166" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.0" fill="#5D6370">CONTRIBUTED</text>
-  <text x="516" y="202" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#121212">11</text>
-  <line x1="0" y1="226" x2="640" y2="226" stroke="#E4DFEC" stroke-width="1"/>
-  <text x="0" y="250" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.1" fill="#5D6370">TOP LANGUAGES</text>
-  <text x="640" y="250" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#5D6370">OWNED &amp; ORG REPOS</text>
-  <rect x="0" y="264" width="640" height="4" fill="#EFEBF5"/>
-  <rect x="0.0" y="264" width="302.0" height="4" fill="#3572A5"/>
-  <rect x="303.5" y="264" width="98.5" height="4" fill="#dea584"/>
-  <rect x="403.4" y="264" width="49.6" height="4" fill="#3178c6"/>
-  <rect x="454.5" y="264" width="42.5" height="4" fill="#f34b7d"/>
-  <rect x="498.5" y="264" width="28.0" height="4" fill="#ff5a03"/>
-  <rect x="528.0" y="264" width="23.5" height="4" fill="#f1e05a"/>
-  <rect x="553.0" y="264" width="18.6" height="4" fill="#00ADD8"/>
-  <rect x="573.2" y="264" width="19.3" height="4" fill="#239dad"/>
-  <rect x="593.9" y="264" width="46.1" height="4" fill="#E4DFEC"/>
-  <line x1="320" y1="284" x2="320" y2="372" stroke="#E4DFEC" stroke-width="1"/>
-  <rect x="0" y="287" width="7" height="7" fill="#3572A5"/>
-  <text x="14" y="294" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">Python</text>
-  <text x="244" y="294" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">2.31 MB</text>
-  <text x="300" y="294" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">47.4%</text>
-  <rect x="340" y="287" width="7" height="7" fill="#dea584"/>
-  <text x="354" y="294" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">Rust</text>
-  <text x="584" y="294" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">778 KB</text>
-  <text x="640" y="294" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">15.6%</text>
-  <rect x="0" y="311" width="7" height="7" fill="#3178c6"/>
-  <text x="14" y="318" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">TypeScript</text>
-  <text x="244" y="318" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">397 KB</text>
-  <text x="300" y="318" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">8.0%</text>
-  <rect x="340" y="311" width="7" height="7" fill="#f34b7d"/>
-  <text x="354" y="318" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">C++</text>
-  <text x="584" y="318" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">342 KB</text>
-  <text x="640" y="318" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">6.9%</text>
-  <rect x="0" y="335" width="7" height="7" fill="#ff5a03"/>
-  <text x="14" y="342" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">Astro</text>
-  <text x="244" y="342" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">229 KB</text>
-  <text x="300" y="342" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">4.6%</text>
-  <rect x="340" y="335" width="7" height="7" fill="#f1e05a"/>
-  <text x="354" y="342" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">JavaScript</text>
-  <text x="584" y="342" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">195 KB</text>
-  <text x="640" y="342" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">3.9%</text>
-  <rect x="0" y="359" width="7" height="7" fill="#00ADD8"/>
-  <text x="14" y="366" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">Go</text>
-  <text x="244" y="366" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">157 KB</text>
-  <text x="300" y="366" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">3.1%</text>
-  <rect x="340" y="359" width="7" height="7" fill="#239dad"/>
-  <text x="354" y="366" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#22272A">Typst</text>
-  <text x="584" y="366" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5D6370">150 KB</text>
-  <text x="640" y="366" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#22272A">3.0%</text>
-  <line x1="0" y1="388" x2="640" y2="388" stroke="#E4DFEC" stroke-width="1"/>
+  <rect x="0" y="0" width="56" height="2.5" fill="#5C3093"/>
+  <text x="0" y="30" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6" fill="#5C3093">KISECHAN<tspan fill="#5D6370" font-weight="400"> // METRICS</tspan></text>
+  <text x="640" y="30" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.8" fill="#5D6370">UPDATED 2026-12-28</text>
+  <text x="0" y="68" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#121212">JLU SE &#39;23 → SJTU SAI &#39;27</text>
+  <text x="0" y="95" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#22272A">Embodied Intelligence, Multimodal Learning, Systems</text>
+  <text x="0" y="121" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" fill="#5D6370">Rust  /  Go  /  TypeScript  /  Python  /  Typst</text>
+  <line x1="0" y1="144" x2="640" y2="144" stroke="#E4DFEC" stroke-width="1"/>
+  <line x1="130" y1="166" x2="130" y2="222" stroke="#E4DFEC" stroke-width="1"/>
+  <line x1="340" y1="166" x2="340" y2="222" stroke="#E4DFEC" stroke-width="1"/>
+  <line x1="500" y1="166" x2="500" y2="222" stroke="#E4DFEC" stroke-width="1"/>
+  <text x="0" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#5D6370">TOTAL STARS</text>
+  <text x="0" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">178</text>
+  <text x="146" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#5D6370">COMMITS (ONE YEAR)</text>
+  <text x="146" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#5C3093">1,281</text>
+  <text x="356" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#5D6370">PRS &amp; REVIEWS</text>
+  <text x="356" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">46</text>
+  <text x="516" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#5D6370">CONTRIBUTED</text>
+  <text x="516" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">11</text>
+  <line x1="0" y1="244" x2="640" y2="244" stroke="#E4DFEC" stroke-width="1"/>
+  <text x="0" y="269" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.0" fill="#5D6370">TOP LANGUAGES</text>
+  <text x="640" y="269" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#5D6370">OWNED &amp; ORG REPOS</text>
+  <rect x="0" y="284" width="640" height="5" fill="#EFEBF5"/>
+  <rect x="0.0" y="284" width="302.0" height="5" fill="#3572A5"/>
+  <rect x="303.5" y="284" width="98.5" height="5" fill="#dea584"/>
+  <rect x="403.4" y="284" width="49.6" height="5" fill="#3178c6"/>
+  <rect x="454.5" y="284" width="42.5" height="5" fill="#f34b7d"/>
+  <rect x="498.5" y="284" width="28.0" height="5" fill="#ff5a03"/>
+  <rect x="528.0" y="284" width="23.5" height="5" fill="#f1e05a"/>
+  <rect x="553.0" y="284" width="18.6" height="5" fill="#00ADD8"/>
+  <rect x="573.2" y="284" width="19.3" height="5" fill="#239dad"/>
+  <rect x="593.9" y="284" width="46.1" height="5" fill="#E4DFEC"/>
+  <line x1="320" y1="306" x2="320" y2="408" stroke="#E4DFEC" stroke-width="1"/>
+  <rect x="0" y="311" width="8" height="8" fill="#3572A5"/>
+  <text x="16" y="319" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">Python</text>
+  <text x="236" y="319" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">2.31 MB</text>
+  <text x="300" y="319" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">47.4%</text>
+  <rect x="340" y="311" width="8" height="8" fill="#dea584"/>
+  <text x="356" y="319" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">Rust</text>
+  <text x="576" y="319" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">778 KB</text>
+  <text x="640" y="319" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">15.6%</text>
+  <rect x="0" y="339" width="8" height="8" fill="#3178c6"/>
+  <text x="16" y="347" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">TypeScript</text>
+  <text x="236" y="347" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">397 KB</text>
+  <text x="300" y="347" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">8.0%</text>
+  <rect x="340" y="339" width="8" height="8" fill="#f34b7d"/>
+  <text x="356" y="347" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">C++</text>
+  <text x="576" y="347" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">342 KB</text>
+  <text x="640" y="347" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">6.9%</text>
+  <rect x="0" y="367" width="8" height="8" fill="#ff5a03"/>
+  <text x="16" y="375" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">Astro</text>
+  <text x="236" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">229 KB</text>
+  <text x="300" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">4.6%</text>
+  <rect x="340" y="367" width="8" height="8" fill="#f1e05a"/>
+  <text x="356" y="375" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">JavaScript</text>
+  <text x="576" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">195 KB</text>
+  <text x="640" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">3.9%</text>
+  <rect x="0" y="395" width="8" height="8" fill="#00ADD8"/>
+  <text x="16" y="403" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">Go</text>
+  <text x="236" y="403" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">157 KB</text>
+  <text x="300" y="403" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">3.1%</text>
+  <rect x="340" y="395" width="8" height="8" fill="#239dad"/>
+  <text x="356" y="403" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">Typst</text>
+  <text x="576" y="403" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#5D6370">150 KB</text>
+  <text x="640" y="403" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#22272A">3.0%</text>
+  <line x1="0" y1="426" x2="640" y2="426" stroke="#E4DFEC" stroke-width="1"/>
 </svg>
