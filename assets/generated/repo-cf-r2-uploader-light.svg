@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="36" viewBox="0 0 580 36" role="img" aria-labelledby="repo-title repo-desc">
+  <title id="repo-title">cf-r2-uploader</title>
+  <desc id="repo-desc">cf-r2-uploader (Swift, 4 stars)</desc>
+  <text x="0" y="17" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">cf-r2-uploader</text>
+  <rect x="266" y="9" width="7" height="7" fill="#F05138"/>
+  <text x="279" y="17" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#5D6370">Swift</text>
+  <rect x="378" y="11" width="118" height="4" fill="#EFEBF5"/>
+  <rect x="378" y="11" width="30.5" height="4" fill="#8F74B8"/>
+  <text x="580" y="17" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#22272A">4<tspan fill="#5D6370"> ★</tspan></text>
+  <line x1="0" y1="33" x2="580" y2="33" stroke="#E4DFEC" stroke-width="1"/>
+</svg>

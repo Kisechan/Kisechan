@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="26" viewBox="0 0 580 26" role="img" aria-labelledby="repo-title repo-desc">
+  <title id="repo-title">kashi-emojilize</title>
+  <desc id="repo-desc">kashi-emojilize (TypeScript, 22 stars)</desc>
+  <text x="0" y="17" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#22272A">kashi-emojilize</text>
+  <rect x="266" y="9" width="7" height="7" fill="#3178c6"/>
+  <text x="279" y="17" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#5D6370">TypeScript</text>
+  <rect x="378" y="11" width="118" height="4" fill="#EFEBF5"/>
+  <rect x="378" y="11" width="59.5" height="4" fill="#8F74B8"/>
+  <text x="580" y="17" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#22272A">22<tspan fill="#5D6370"> ★</tspan></text>
+</svg>
