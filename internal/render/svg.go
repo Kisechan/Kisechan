@@ -4,11 +4,14 @@ import (
 	"fmt"
 	"html"
 	"math"
+	"regexp"
 	"strings"
 
 	"github.com/Kisechan/Kisechan/internal/config"
 	"github.com/Kisechan/Kisechan/internal/github"
 )
+
+var profileImgAltRe = regexp.MustCompile(`(<img\b[^>]*src="\./assets/generated/profile-light\.svg"[^>]*\balt=")[^"]*(")`)
 
 const (
 	fontSans = `Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`
@@ -23,9 +26,13 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 		height = 430
 	)
 
+	summary := BuildProfileSummary(cfg, m)
+
 	var b strings.Builder
-	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-label="%s GitHub Metrics">`+"\n",
-		width, height, width, height, html.EscapeString(cfg.HeaderTitle))
+	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-labelledby="profile-title profile-desc">`+"\n",
+		width, height, width, height)
+	fmt.Fprintf(&b, `  <title id="profile-title">%s GitHub Metrics</title>`+"\n", html.EscapeString(cfg.HeaderTitle))
+	fmt.Fprintf(&b, `  <desc id="profile-desc">%s</desc>`+"\n", html.EscapeString(summary))
 
 	// Top editorial hairline + purple accent rule
 	fmt.Fprintf(&b, `  <line x1="0" y1="1" x2="%d" y2="1" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
@@ -181,6 +188,44 @@ func RenderLinkSVG(item config.LinkItem, theme config.Theme) string {
 	b.WriteString("</text>\n")
 	b.WriteString("</svg>\n")
 	return b.String()
+}
+
+// BuildProfileSummary produces a concise plain-text summary of all profile metrics for alt text and SVG <desc>.
+func BuildProfileSummary(cfg config.ProfileConfig, m github.Metrics) string {
+	langs := make([]string, 0, len(m.TopLanguages))
+	for i, lang := range m.TopLanguages {
+		if i >= 8 {
+			break
+		}
+		langs = append(langs, fmt.Sprintf("%s %.1f%% (%s)", lang.Name, lang.Percent, formatBytes(lang.Bytes)))
+	}
+
+	var b strings.Builder
+	fmt.Fprintf(&b, "%s (%s) | %s | Stack: %s | GitHub Metrics (updated %s): %s Stars, %s Commits (one year), %s PRs & Reviews, %s Contributed repos",
+		cfg.Username,
+		cfg.Affiliation,
+		cfg.Interests,
+		strings.Join(strings.Fields(strings.ReplaceAll(cfg.StackLine, "/", " ")), ", "),
+		m.UpdatedAt.Format("2006-01-02"),
+		formatNumber(m.TotalStars),
+		formatNumber(m.Commits1Y),
+		formatNumber(m.PRsAndReviews),
+		formatNumber(m.ContributedTo),
+	)
+	if len(langs) > 0 {
+		fmt.Fprintf(&b, " | Top Languages: %s", strings.Join(langs, ", "))
+	}
+	return b.String()
+}
+
+// UpdateReadmeAlt replaces the alt attribute of the profile SVG <img> tag in README.md.
+func UpdateReadmeAlt(readmeContent, altText string) (string, error) {
+	if !profileImgAltRe.MatchString(readmeContent) {
+		return "", fmt.Errorf("profile image tag not found in README")
+	}
+	escaped := html.EscapeString(altText)
+	updated := profileImgAltRe.ReplaceAllString(readmeContent, "${1}"+strings.ReplaceAll(escaped, "$", "$$")+"${2}")
+	return updated, nil
 }
 
 func formatBytes(n int64) string {

@@ -15,6 +15,7 @@ import (
 
 func main() {
 	outDir := flag.String("out", "assets/generated", "output directory for generated SVGs")
+	readmePath := flag.String("readme", "README.md", "path to README.md for syncing accessible alt text (empty to skip)")
 	flag.Parse()
 
 	token := os.Getenv("PROFILE_TOKEN")
@@ -64,6 +65,26 @@ func main() {
 			linkSVG := render.RenderLinkSVG(item, theme)
 			if err := os.WriteFile(linkPath, []byte(linkSVG), 0o644); err != nil {
 				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", linkPath, err)
+				os.Exit(1)
+			}
+		}
+	}
+
+	if *readmePath != "" {
+		raw, err := os.ReadFile(*readmePath)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "error reading %s: %v\n", *readmePath, err)
+			os.Exit(1)
+		}
+		summary := render.BuildProfileSummary(cfg, metrics)
+		updated, err := render.UpdateReadmeAlt(string(raw), summary)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "error updating %s alt text: %v\n", *readmePath, err)
+			os.Exit(1)
+		}
+		if updated != string(raw) {
+			if err := os.WriteFile(*readmePath, []byte(updated), 0o644); err != nil {
+				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", *readmePath, err)
 				os.Exit(1)
 			}
 		}

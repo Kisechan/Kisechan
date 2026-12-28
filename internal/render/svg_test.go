@@ -35,6 +35,7 @@ func TestRenderProfileSVG(t *testing.T) {
 			t.Fatalf("%s: invalid svg envelope", theme.Name)
 		}
 		for _, want := range []string{
+			"<title id=\"profile-title\">", "<desc id=\"profile-desc\">",
 			"KISECHAN", "METRICS", "COMMITS (ONE YEAR)", "JLU SE &#39;23",
 			"1,245", "Python", "2.31 MB", "47.4%", "Go", "157 KB", "Typst", theme.Accent,
 		} {
@@ -56,6 +57,18 @@ func TestRenderLinkSVG(t *testing.T) {
 		if !strings.Contains(svg, config.LightTheme.Link) {
 			t.Errorf("link %s missing kscn.uk purple link color", item.ID)
 		}
+	}
+}
+
+func TestUpdateReadmeAlt(t *testing.T) {
+	in := `<picture><img width="580" src="./assets/generated/profile-light.svg" alt="old alt" /></picture>`
+	out, err := UpdateReadmeAlt(in, `Kisechan (JLU SE '23) | 178 Stars & 1,245 Commits`)
+	if err != nil {
+		t.Fatalf("unexpected error: %v", err)
+	}
+	want := `<picture><img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23) | 178 Stars &amp; 1,245 Commits" /></picture>`
+	if out != want {
+		t.Errorf("got %q, want %q", out, want)
 	}
 }
 
