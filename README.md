@@ -6,8 +6,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/profile-light.svg" />
-  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,285 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (397 KB), C++ 6.9% (342 KB), Astro 4.6% (229 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)" />
+  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,291 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (398 KB), C++ 6.9% (342 KB), Astro 4.6% (230 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)" />
 </picture>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/section-contributions-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/section-contributions-light.svg" /><img width="580" src="./assets/generated/section-contributions-light.svg" alt="Contributions" /></picture><br />
+  <a href="https://github.com/maboloshi/github-chinese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-github-chinese-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-github-chinese-light.svg" /><img width="580" src="./assets/generated/repo-github-chinese-light.svg" alt="maboloshi/github-chinese (JavaScript, 42.8k stars)" /></picture></a><br />
+  <a href="https://github.com/userElaina/Open-JLU"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-open-jlu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-open-jlu-light.svg" /><img width="580" src="./assets/generated/repo-open-jlu-light.svg" alt="userElaina/Open-JLU (Markdown, 550 stars)" /></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/section-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/section-projects-light.svg" /><img width="580" src="./assets/generated/section-projects-light.svg" alt="Projects" /></picture><br />
+  <a href="https://github.com/Kisechan/kashi-emojilize"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-kashi-emojilize-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-kashi-emojilize-light.svg" /><img width="580" src="./assets/generated/repo-kashi-emojilize-light.svg" alt="kashi-emojilize (TypeScript, 22 stars)" /></picture></a><br />
+  <a href="https://github.com/Kisechan/db-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-db-engine-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-db-engine-light.svg" /><img width="580" src="./assets/generated/repo-db-engine-light.svg" alt="db-engine (Rust, 7 stars)" /></picture></a><br />
+  <a href="https://github.com/wendaining/recall"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-recall-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-recall-light.svg" /><img width="580" src="./assets/generated/repo-recall-light.svg" alt="wendaining/recall (Rust, 5 stars)" /></picture></a><br />
+  <a href="https://github.com/Kisechan/cf-r2-uploader"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-cf-r2-uploader-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-cf-r2-uploader-light.svg" /><img width="580" src="./assets/generated/repo-cf-r2-uploader-light.svg" alt="cf-r2-uploader (Swift, 4 stars)" /></picture></a>
+</p>
 
 <p>
   <a href="https://kscn.uk/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-blog-note-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-blog-note-light.svg" /><img height="28" src="./assets/generated/link-blog-note-light.svg" alt="Notes and essays at kscn.uk/blog" /></picture></a>
