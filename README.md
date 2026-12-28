@@ -6,7 +6,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/profile-light.svg" />
-  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan GitHub Metrics" />
+  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,285 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (397 KB), C++ 6.9% (342 KB), Astro 4.6% (229 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)" />
 </picture>
 
 <p>

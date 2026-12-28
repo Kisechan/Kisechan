@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="430" viewBox="0 0 580 430" role="img" aria-label="KISECHAN GitHub Metrics">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="430" viewBox="0 0 580 430" role="img" aria-labelledby="profile-title profile-desc">
+  <title id="profile-title">KISECHAN GitHub Metrics</title>
+  <desc id="profile-desc">Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,285 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (397 KB), C++ 6.9% (342 KB), Astro 4.6% (229 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)</desc>
   <line x1="0" y1="1" x2="580" y2="1" stroke="#E4DFEC" stroke-width="1"/>
   <rect x="0" y="0" width="54" height="2.5" fill="#5C3093"/>
   <text x="0" y="30" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6" fill="#5C3093">KISECHAN<tspan fill="#5D6370" font-weight="400"> // METRICS</tspan></text>
@@ -13,9 +15,9 @@
   <text x="0" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#5D6370">TOTAL STARS</text>
   <text x="0" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">178</text>
   <text x="128" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#5D6370">COMMITS (ONE YEAR)</text>
-  <text x="128" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#5C3093">1,266</text>
+  <text x="128" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#5C3093">1,285</text>
   <text x="326" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#5D6370">PRS &amp; REVIEWS</text>
-  <text x="326" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">54</text>
+  <text x="326" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">46</text>
   <text x="472" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#5D6370">CONTRIBUTED</text>
   <text x="472" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#121212">11</text>
   <line x1="0" y1="244" x2="580" y2="244" stroke="#E4DFEC" stroke-width="1"/>
