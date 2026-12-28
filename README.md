@@ -1,81 +1,28 @@
-<h1 align="center"><i>"Non est ad astra mollis e terris via." </i>🚀</h1>
+<picture>
+  <source media="(min-width: 768px)" srcset="./assets/oc.webp" />
+  <img align="right" width="180" src="./assets/empty.svg" alt="Kisechan OC" />
+</picture>
 
-Hello, here is **Kisechan**! 
-- Undergraduate \'27 @ CSW, Jilin University, Excellent Engineers Program.
-- Incoming M. Eng. @ SAI, Shanghai Jiao Tong University.
-- Interested in 🤖 embodied intelligence and 👀 multimodal learning.
-- Loving to build interesting applications with [![](https://img.shields.io/badge/-Go-%2300ADD8?style=flat&logo=go&logoColor=white)](https://go.dev/), [![](https://img.shields.io/badge/-Rust-%23B7410e?style=flat&logo=rust&logoColor=white
-)](https://rust-lang.org/), [![](https://img.shields.io/badge/-TypeScript-%233178C6?style=flat&logo=typescript&logoColor=white
-)](https://www.typescriptlang.org/) & [![](https://img.shields.io/badge/-Python-%233776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/) and Write with [![](https://img.shields.io/badge/-Typst-%23239DAD?style=flat&logo=typst&logoColor=white
-)](https://typst.app/).
-- Fan of 🎤 vocaloid, 🎸🎵 J-Pop and ⛩️ Touhou.
-- Enthusiast of 🌍 linguistics, 🛤️ railtransits & 🔭🪐 astronomy.
-- 🧪 CChOer from 2020 to 2022.
-- Learn more from [🔗 my blog](https://blog.kisechan.space/) and [📰 Zhihu](https://www.zhihu.com/people/kisechan).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/generated/profile-light.svg" />
+  <img width="640" src="./assets/generated/profile-light.svg" alt="Kisechan GitHub Metrics" />
+</picture>
 
-<details>
+<p>
+  <a href="https://kscn.uk/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-blog-note-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-blog-note-light.svg" /><img height="24" src="./assets/generated/link-blog-note-light.svg" alt="Notes and essays at kscn.uk/blog" /></picture></a>
+</p>
 
-<summary>Click to Show Tech-Stacks</summary>
+<p>
+  <a href="https://kscn.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-home-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-home-light.svg" /><img height="24" src="./assets/generated/link-home-light.svg" alt="kscn.uk" /></picture></a>
+  <a href="https://x.com/Kiseplatinyl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-x-light.svg" /><img height="24" src="./assets/generated/link-x-light.svg" alt="X" /></picture></a>
+  <a href="https://t.me/kiseplatinyl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-telegram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-telegram-light.svg" /><img height="24" src="./assets/generated/link-telegram-light.svg" alt="Telegram" /></picture></a>
+  <a href="https://www.zhihu.com/people/kisechan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-zhihu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-zhihu-light.svg" /><img height="24" src="./assets/generated/link-zhihu-light.svg" alt="Zhihu" /></picture></a>
+  <a href="mailto:akarin@kscn.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/link-email-light.svg" /><img height="24" src="./assets/generated/link-email-light.svg" alt="akarin@kscn.uk" /></picture></a>
+</p>
 
-### Tools & Tech-Stacks :movie_camera:
+<br clear="both" />
 
-#### Programming Languages :telescope:
-
-<!-- Programming Languages -->
-
-![](https://go-skill-icons.vercel.app/api/icons?i=c,cpp,py,go,rust,java,js,ts,bash&theme=light&perline=9)
-
-#### Toolchains & Frameworks :open_file_folder:
-
-![](https://go-skill-icons.vercel.app/api/icons?i=git,vue,vite,elementplus,nodejs,npm,electron,qt,nginx,pytorch,anaconda,docker,mysql,sqlite,oracle,redis,mongodb,neo4j,hadoop&theme=light&perline=9)
-
-#### Document & Typesetting :pencil2:
-
-<!-- LaTeX, Typst and Markdown -->
-
-![](https://go-skill-icons.vercel.app/api/icons?i=typst,latex,md,html,css,json,regex&theme=light)
-
-#### IDEs, Services & OSes :milky_way:
-
-![](https://go-skill-icons.vercel.app/api/icons?i=macos,linux,windows,wsl&theme=light)
-
-![](https://go-skill-icons.vercel.app/api/icons?i=vscode,idea,vim,claude,githubcopilot,github,azure,chrome,cloudflare,hexo,vercel,workers,githubactions&theme=light)
-
-</details>
-
-## Programming :speech_balloon:
-
-<!-- <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kisechan&theme=minimal">
-</div> -->
-
-<a href="https://github-readme-stats.kisechan.space/"><div align="center">
-  <img src="https://github-readme-stats.kisechan.space/api?username=Kisechan&show=reviews&count_private=true&show_icons=true&line_height=37&hide_border=true">
-  <img src="https://github-readme-stats.kisechan.space/api/top-langs/?username=kisechan&hide=html,css&exclude_repo=Blog-Source,Status,kisechan.github.io,Algorithm,StatusLive-Self,cpp-assignments,Java-Assignments,ordering-system,takeout-ordering-system&hide_border=true&langs_count=8&card_width=200&stats_format=bytes&layout=donut">
-</div></a>
-
-## Blog Posts :fire:
-
-Here are my latest [blog](https://blog.kisechan.space/) posts:
-
-<!-- BLOG-POST-LIST:START --><li> 💎 <a href="https://kscn.uk/blog/2026/2026/">2026 年度总结</a> | 🗓 <b>2026-12-25</b> </li>
-<li> 🎀 <a href="https://kscn.uk/blog/2026/posix-xbd/">POSIX 标准阅读（1）：XBD-1</a> | 🗓 <b>2026-12-17</b> </li>
-<li> 🎀 <a href="https://kscn.uk/blog/2026/cometa/">Κομήτης 的历史和思维，若能成为彗星</a> | 🗓 <b>2026-11-23</b> </li>
-<li> 🎈 <a href="https://kscn.uk/blog/2026/cloudflare-dns/">Cloudflare 文档学习：DNS</a> | 🗓 <b>2026-11-22</b> </li>
-<li> 🎁 <a href="https://kscn.uk/blog/2026/starry-and-voyage-1977/">星空和 Voyage 1977</a> | 🗓 <b>2026-11-20</b> </li>
-<!-- BLOG-POST-LIST:END -->
-
-## Reach Me :loudspeaker:
-
-- Email: [kisechan_[at]outlook.com](mailto:&#107;&#105;&#115;&#101;&#99;&#104;&#97;&#110;&#95;&#64;&#111;&#117;&#116;&#108;&#111;&#111;&#107;&#46;&#99;&#111;&#109;)
-- Telegram: [t.me/kiseplatinyl](https://t.me/kiseplatinyl)
-
-**Social Media**
-- Zhihu: [@kisechan](https://www.zhihu.com/people/kisechan)
-- Twitter: [@Kiseplatinyl](https://x.com/Kiseplatinyl)
-
----
-
-<a href="https://count.getloli.com/"><div align="center">
-  <img src="https://count.getloli.com/@Kisechan?name=Kisechan&theme=miku&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" style="width: 640px;" alt="Kisechan" />
-</div><a/>
+<p align="center">
+  <a href="https://count.getloli.com/"><img src="https://count.getloli.com/@Kisechan?name=Kisechan&theme=miku&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" width="420" alt="Kisechan visitor counter" /></a>
+</p>
