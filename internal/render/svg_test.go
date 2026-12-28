@@ -100,3 +100,47 @@ func TestFormatNumber(t *testing.T) {
 		}
 	}
 }
+
+func TestStarBarAndRepoRowSVG(t *testing.T) {
+	if r := starBarRatio(0); r != 0 {
+		t.Errorf("starBarRatio(0) = %v, want 0", r)
+	}
+	if r := starBarRatio(500); r != 1.0 {
+		t.Errorf("starBarRatio(500) = %v, want 1.0", r)
+	}
+	if r := starBarRatio(42807); r != 1.0 {
+		t.Errorf("starBarRatio(42807) = %v, want 1.0", r)
+	}
+	if r := starBarRatio(22); r < 0.45 || r > 0.55 {
+		t.Errorf("starBarRatio(22) = %v, expected ~0.5", r)
+	}
+	if got := formatStars(42807); got != "42.8k" {
+		t.Errorf("formatStars(42807) = %q, want 42.8k", got)
+	}
+	if got := formatStars(549); got != "549" {
+		t.Errorf("formatStars(549) = %q, want 549", got)
+	}
+
+	hdr := RenderSectionHeaderSVG("PROJECTS", config.LightTheme)
+	if !strings.Contains(hdr, "PROJECTS") {
+		t.Errorf("section header missing expected label")
+	}
+
+	repo := github.FeaturedRepoStat{
+		Item: config.RepoItem{
+			Slug:        "db-engine",
+			DisplayName: "Kisechan/db-engine",
+		},
+		Stars:    7,
+		Language: "Rust",
+		Color:    "#dea584",
+		URL:      "https://github.com/Kisechan/db-engine",
+	}
+	row := RenderRepoRowSVG(repo, true, config.DarkTheme)
+	for _, want := range []string{"Kisechan/db-engine", "Rust", ">7<tspan", config.DarkTheme.SoftAccent} {
+		if !strings.Contains(row, want) {
+			t.Errorf("repo row SVG missing %q", want)
+		}
+	}
+}
+

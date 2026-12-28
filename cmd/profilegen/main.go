@@ -52,6 +52,8 @@ func main() {
 	blogCallout, links := config.DefaultLinks()
 	allLinks := append([]config.LinkItem{blogCallout}, links...)
 
+	allFeatured := append(append([]github.FeaturedRepoStat{}, metrics.Projects...), metrics.Contributions...)
+
 	for _, theme := range themes {
 		profilePath := filepath.Join(*outDir, fmt.Sprintf("profile-%s.svg", theme.Name))
 		profileSVG := render.RenderProfileSVG(cfg, metrics, theme)
@@ -65,6 +67,33 @@ func main() {
 			linkSVG := render.RenderLinkSVG(item, theme)
 			if err := os.WriteFile(linkPath, []byte(linkSVG), 0o644); err != nil {
 				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", linkPath, err)
+				os.Exit(1)
+			}
+		}
+
+		projHeaderPath := filepath.Join(*outDir, fmt.Sprintf("section-projects-%s.svg", theme.Name))
+		if err := os.WriteFile(projHeaderPath, []byte(render.RenderSectionHeaderSVG("PROJECTS", theme)), 0o644); err != nil {
+			fmt.Fprintf(os.Stderr, "error writing %s: %v\n", projHeaderPath, err)
+			os.Exit(1)
+		}
+
+		contribHeaderPath := filepath.Join(*outDir, fmt.Sprintf("section-contributions-%s.svg", theme.Name))
+		if err := os.WriteFile(contribHeaderPath, []byte(render.RenderSectionHeaderSVG("CONTRIBUTIONS", theme)), 0o644); err != nil {
+			fmt.Fprintf(os.Stderr, "error writing %s: %v\n", contribHeaderPath, err)
+			os.Exit(1)
+		}
+
+		for i, repo := range metrics.Projects {
+			repoPath := filepath.Join(*outDir, fmt.Sprintf("repo-%s-%s.svg", repo.Item.Slug, theme.Name))
+			if err := os.WriteFile(repoPath, []byte(render.RenderRepoRowSVG(repo, i == len(metrics.Projects)-1, theme)), 0o644); err != nil {
+				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", repoPath, err)
+				os.Exit(1)
+			}
+		}
+		for i, repo := range metrics.Contributions {
+			repoPath := filepath.Join(*outDir, fmt.Sprintf("repo-%s-%s.svg", repo.Item.Slug, theme.Name))
+			if err := os.WriteFile(repoPath, []byte(render.RenderRepoRowSVG(repo, i == len(metrics.Contributions)-1, theme)), 0o644); err != nil {
+				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", repoPath, err)
 				os.Exit(1)
 			}
 		}
@@ -82,6 +111,7 @@ func main() {
 			fmt.Fprintf(os.Stderr, "error updating %s alt text: %v\n", *readmePath, err)
 			os.Exit(1)
 		}
+		updated = render.UpdateReadmeRepoAlts(updated, allFeatured)
 		if updated != string(raw) {
 			if err := os.WriteFile(*readmePath, []byte(updated), 0o644); err != nil {
 				fmt.Fprintf(os.Stderr, "error writing %s: %v\n", *readmePath, err)

@@ -228,6 +228,108 @@ func UpdateReadmeAlt(readmeContent, altText string) (string, error) {
 	return updated, nil
 }
 
+// RenderSectionHeaderSVG renders a compact muted section label (580x24) matching TOP LANGUAGES.
+func RenderSectionHeaderSVG(title string, theme config.Theme) string {
+	const (
+		width  = 580
+		height = 24
+	)
+	var b strings.Builder
+	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-label="%s">`+"\n",
+		width, height, width, height, html.EscapeString(title))
+	fmt.Fprintf(&b, `  <text x="0" y="17" font-family="%s" font-size="11" font-weight="600" letter-spacing="1.0" fill="%s">%s</text>`+"\n",
+		fontMono, theme.Muted, html.EscapeString(title))
+	b.WriteString("</svg>\n")
+	return b.String()
+}
+
+// RenderRepoRowSVG renders a compact single-line clickable repository row (580x26) aligned to the left column.
+// No description, restrained colors, language before stars, and a 500-star capped horizontal bar.
+func RenderRepoRowSVG(repo github.FeaturedRepoStat, isLast bool, theme config.Theme) string {
+	const (
+		width = 580
+		barX  = 378
+		barY  = 11
+		barW  = 118.0
+		barH  = 4
+	)
+	height := 26
+	if isLast {
+		height = 36 // Extra breathing room + bottom hairline ending the section
+	}
+
+	starStr := formatStars(repo.Stars)
+	altSummary := BuildRepoSummary(repo)
+	fillW := starBarRatio(repo.Stars) * barW
+
+	var b strings.Builder
+	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-labelledby="repo-title repo-desc">`+"\n",
+		width, height, width, height)
+	fmt.Fprintf(&b, `  <title id="repo-title">%s</title>`+"\n", html.EscapeString(repo.Item.DisplayName))
+	fmt.Fprintf(&b, `  <desc id="repo-desc">%s</desc>`+"\n", html.EscapeString(altSummary))
+
+	// Repo name (calm body text, not loud accent)
+	fmt.Fprintf(&b, `  <text x="0" y="17" font-family="%s" font-size="13.5" font-weight="500" fill="%s">%s</text>`+"\n",
+		fontSans, theme.Text, html.EscapeString(repo.Item.DisplayName))
+
+	// Language square + name (right before star bar)
+	fmt.Fprintf(&b, `  <rect x="266" y="9" width="7" height="7" fill="%s"/>`+"\n", html.EscapeString(repo.Color))
+	fmt.Fprintf(&b, `  <text x="279" y="17" font-family="%s" font-size="12" fill="%s">%s</text>`+"\n",
+		fontMono, theme.Muted, html.EscapeString(repo.Language))
+
+	// Flat horizontal star bar (soft purple, capped at 500 stars = 100%)
+	fmt.Fprintf(&b, `  <rect x="%d" y="%d" width="%.0f" height="%d" fill="%s"/>`+"\n", barX, barY, barW, barH, theme.BarTrack)
+	if fillW > 0 {
+		fmt.Fprintf(&b, `  <rect x="%d" y="%d" width="%.1f" height="%d" fill="%s"/>`+"\n", barX, barY, fillW, barH, theme.SoftAccent)
+	}
+
+	// Star count + subtle star glyph
+	fmt.Fprintf(&b, `  <text x="%d" y="17" text-anchor="end" font-family="%s" font-size="12.5" font-weight="500" fill="%s">%s<tspan fill="%s"> ★</tspan></text>`+"\n",
+		width, fontMono, theme.Text, html.EscapeString(starStr), theme.Muted)
+
+	if isLast {
+		fmt.Fprintf(&b, `  <line x1="0" y1="33" x2="%d" y2="33" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
+	}
+	b.WriteString("</svg>\n")
+	return b.String()
+}
+
+// BuildRepoSummary returns an accessible plain-text summary for one featured repo row.
+func BuildRepoSummary(repo github.FeaturedRepoStat) string {
+	return fmt.Sprintf("%s (%s, %s stars)", repo.Item.DisplayName, repo.Language, formatStars(repo.Stars))
+}
+
+// UpdateReadmeRepoAlts updates the alt attributes for all featured repo row <img> tags in README.md.
+func UpdateReadmeRepoAlts(readmeContent string, repos []github.FeaturedRepoStat) string {
+	updated := readmeContent
+	for _, repo := range repos {
+		pattern := fmt.Sprintf(`(<img\b[^>]*src="\./assets/generated/repo-%s-light\.svg"[^>]*\balt=")[^"]*(")`, regexp.QuoteMeta(repo.Item.Slug))
+		re := regexp.MustCompile(pattern)
+		escaped := html.EscapeString(BuildRepoSummary(repo))
+		updated = re.ReplaceAllString(updated, "${1}"+strings.ReplaceAll(escaped, "$", "$$")+"${2}")
+	}
+	return updated
+}
+
+// starBarRatio computes a log-normalized fill ratio in [0, 1], saturating at 500 stars = 1.0.
+func starBarRatio(stars int) float64 {
+	if stars <= 0 {
+		return 0
+	}
+	if stars >= 500 {
+		return 1.0
+	}
+	return math.Log10(float64(stars)+1) / math.Log10(501)
+}
+
+// formatStars formats star counts compactly (e.g. 7, 549, 42.8k).
+func formatStars(n int) string {
+	if n >= 1000 {
+		return fmt.Sprintf("%.1fk", float64(n)/1000.0)
+	}
+	return fmt.Sprintf("%d", n)
+}
+
 func formatBytes(n int64) string {
 	const (
 		kb = 1024.0

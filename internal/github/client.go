@@ -24,6 +24,15 @@ type LanguageStat struct {
 	Percent float64
 }
 
+// FeaturedRepoStat holds live GitHub metadata for one curated repository row.
+type FeaturedRepoStat struct {
+	Item     config.RepoItem
+	Stars    int
+	Language string
+	Color    string
+	URL      string
+}
+
 // Metrics holds the cleaned GitHub profile statistics used for SVG rendering.
 type Metrics struct {
 	TotalStars    int
@@ -31,6 +40,8 @@ type Metrics struct {
 	PRsAndReviews int
 	ContributedTo int
 	TopLanguages  []LanguageStat
+	Projects      []FeaturedRepoStat
+	Contributions []FeaturedRepoStat
 	UpdatedAt     time.Time
 }
 
@@ -236,14 +247,105 @@ func (c *Client) FetchMetrics(ctx context.Context, cfg config.ProfileConfig, now
 	stars, topLangs := AggregateRepos(allRepos, cfg)
 	cc := summary.Data.User.ContributionsCollection
 
+	projectItems, contribItems := config.DefaultFeaturedRepos()
+	allFeatured := append(append([]config.RepoItem{}, projectItems...), contribItems...)
+	featuredStats, err := c.fetchFeaturedRepos(ctx, allFeatured)
+	if err != nil {
+		return Metrics{}, fmt.Errorf("fetch featured repos: %w", err)
+	}
+
+	var projects, contributions []FeaturedRepoStat
+	for _, st := range featuredStats {
+		if st.Item.Group == "contributions" {
+			contributions = append(contributions, st)
+		} else {
+			projects = append(projects, st)
+		}
+	}
+	sortByStarsDesc := func(list []FeaturedRepoStat) {
+		sort.Slice(list, func(i, j int) bool {
+			if list[i].Stars != list[j].Stars {
+				return list[i].Stars > list[j].Stars
+			}
+			return list[i].Item.DisplayName < list[j].Item.DisplayName
+		})
+	}
+	sortByStarsDesc(projects)
+	sortByStarsDesc(contributions)
+
 	return Metrics{
 		TotalStars:    stars,
 		Commits1Y:     cc.TotalCommitContributions + cc.RestrictedContributionsCount,
 		PRsAndReviews: cc.TotalPullRequestContributions + cc.TotalPullRequestReviewContributions,
 		ContributedTo: summary.Data.User.RepositoriesContributedTo.TotalCount,
 		TopLanguages:  topLangs,
+		Projects:      projects,
+		Contributions: contributions,
 		UpdatedAt:     now,
 	}, nil
+}
+
+type featuredRepoNode struct {
+	URL             string `json:"url"`
+	StargazerCount  int    `json:"stargazerCount"`
+	PrimaryLanguage *struct {
+		Name  string `json:"name"`
+		Color string `json:"color"`
+	} `json:"primaryLanguage"`
+}
+
+func (c *Client) fetchFeaturedRepos(ctx context.Context, items []config.RepoItem) ([]FeaturedRepoStat, error) {
+	if len(items) == 0 {
+		return nil, nil
+	}
+
+	var q strings.Builder
+	q.WriteString("query {\n")
+	for i, item := range items {
+		fmt.Fprintf(&q, "  r%d: repository(owner: %q, name: %q) {\n    url\n    stargazerCount\n    primaryLanguage { name color }\n  }\n",
+			i, item.Owner, item.Name)
+	}
+	q.WriteString("}\n")
+
+	var resp struct {
+		Data   map[string]*featuredRepoNode `json:"data"`
+		Errors []graphQLError               `json:"errors"`
+	}
+	if err := c.doGraphQL(ctx, q.String(), nil, &resp); err != nil {
+		return nil, err
+	}
+	if len(resp.Errors) > 0 && len(resp.Data) == 0 {
+		return nil, fmt.Errorf("featured repos graphql error: %s", resp.Errors[0].Message)
+	}
+
+	out := make([]FeaturedRepoStat, 0, len(items))
+	for i, item := range items {
+		key := fmt.Sprintf("r%d", i)
+		node := resp.Data[key]
+		stat := FeaturedRepoStat{
+			Item:     item,
+			Language: item.FallbackLang,
+			Color:    item.FallbackColor,
+			URL:      fmt.Sprintf("https://github.com/%s/%s", item.Owner, item.Name),
+		}
+		if node != nil {
+			stat.Stars = node.StargazerCount
+			if node.URL != "" {
+				stat.URL = node.URL
+			}
+			if node.PrimaryLanguage != nil && node.PrimaryLanguage.Name != "" {
+				stat.Language = node.PrimaryLanguage.Name
+				if node.PrimaryLanguage.Color != "" {
+					stat.Color = node.PrimaryLanguage.Color
+				}
+			}
+		}
+		if stat.Color == "" {
+			stat.Color = "#8B7AA8"
+		}
+		out = append(out, stat)
+	}
+	return out, nil
 }
 
 // AggregateRepos computes owned-repo star totals and filtered language shares across owned & org repos.
