@@ -15,11 +15,11 @@ const (
 	fontMono = `'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`
 )
 
-// RenderProfileSVG generates the main flat editorial profile & metrics SVG (640x430).
-// Designed with zero nested cards and zero capsule badges, synced to kscn.uk's purple palette.
+// RenderProfileSVG generates the main flat editorial profile & metrics SVG (580x430).
+// Sized at 580px so it always sits side-by-side with the right-floated OC (175px) on desktop GitHub viewports.
 func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.Theme) string {
 	const (
-		width  = 640
+		width  = 580
 		height = 430
 	)
 
@@ -29,7 +29,7 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 
 	// Top editorial hairline + purple accent rule
 	fmt.Fprintf(&b, `  <line x1="0" y1="1" x2="%d" y2="1" stroke="%s" stroke-width="1"/>`+"\n", width, theme.Hairline)
-	fmt.Fprintf(&b, `  <rect x="0" y="0" width="56" height="2.5" fill="%s"/>`+"\n", theme.Accent)
+	fmt.Fprintf(&b, `  <rect x="0" y="0" width="54" height="2.5" fill="%s"/>`+"\n", theme.Accent)
 
 	// Header row: KISECHAN // METRICS   UPDATED YYYY-MM-DD
 	fmt.Fprintf(&b, `  <text x="0" y="30" font-family="%s" font-size="14" font-weight="700" letter-spacing="1.6" fill="%s">%s<tspan fill="%s" font-weight="400"> // %s</tspan></text>`+"\n",
@@ -57,13 +57,13 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 	}
 	kpis := []kpi{
 		{label: "TOTAL STARS", value: formatNumber(m.TotalStars), accent: false, x: 0},
-		{label: "COMMITS (ONE YEAR)", value: formatNumber(m.Commits1Y), accent: true, x: 146},
-		{label: "PRS & REVIEWS", value: formatNumber(m.PRsAndReviews), accent: false, x: 356},
-		{label: "CONTRIBUTED", value: formatNumber(m.ContributedTo), accent: false, x: 516},
+		{label: "COMMITS (ONE YEAR)", value: formatNumber(m.Commits1Y), accent: true, x: 128},
+		{label: "PRS & REVIEWS", value: formatNumber(m.PRsAndReviews), accent: false, x: 326},
+		{label: "CONTRIBUTED", value: formatNumber(m.ContributedTo), accent: false, x: 472},
 	}
 
 	// Subtle vertical guide ticks between KPI columns
-	for _, xTick := range []int{130, 340, 500} {
+	for _, xTick := range []int{112, 310, 456} {
 		fmt.Fprintf(&b, `  <line x1="%d" y1="166" x2="%d" y2="222" stroke="%s" stroke-width="1"/>`+"\n", xTick, xTick, theme.Hairline)
 	}
 	for _, item := range kpis {
@@ -71,7 +71,7 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 		if item.accent {
 			valColor = theme.Accent
 		}
-		fmt.Fprintf(&b, `  <text x="%d" y="178" font-family="%s" font-size="11" font-weight="600" letter-spacing="0.9" fill="%s">%s</text>`+"\n",
+		fmt.Fprintf(&b, `  <text x="%d" y="178" font-family="%s" font-size="11" font-weight="600" letter-spacing="0.8" fill="%s">%s</text>`+"\n",
 			item.x, fontMono, theme.Muted, html.EscapeString(item.label))
 		fmt.Fprintf(&b, `  <text x="%d" y="218" font-family="%s" font-size="31" font-weight="600" fill="%s">%s</text>`+"\n",
 			item.x, fontSans, valColor, html.EscapeString(item.value))
@@ -123,10 +123,10 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 	}
 
 	// 2-column x 4-row Swiss ledger for Top 8 languages (name + code size + share)
-	fmt.Fprintf(&b, `  <line x1="320" y1="306" x2="320" y2="408" stroke="%s" stroke-width="1"/>`+"\n", theme.Hairline)
+	fmt.Fprintf(&b, `  <line x1="290" y1="306" x2="290" y2="408" stroke="%s" stroke-width="1"/>`+"\n", theme.Hairline)
 
-	colStart := []int{0, 340}
-	colEnd := []int{300, 640}
+	colStart := []int{0, 308}
+	colEnd := []int{272, 580}
 	rowYs := []int{319, 347, 375, 403}
 
 	for i, lang := range m.TopLanguages {
@@ -143,9 +143,9 @@ func RenderProfileSVG(cfg config.ProfileConfig, m github.Metrics, theme config.T
 			x0, y-8, html.EscapeString(lang.Color))
 		fmt.Fprintf(&b, `  <text x="%d" y="%d" font-family="%s" font-size="13.5" font-weight="500" fill="%s">%s</text>`+"\n",
 			x0+16, y, fontSans, theme.Text, html.EscapeString(lang.Name))
-		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="12.5" fill="%s">%s</text>`+"\n",
-			xEnd-64, y, fontMono, theme.Muted, html.EscapeString(formatBytes(lang.Bytes)))
-		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="13" font-weight="500" fill="%s">%.1f%%</text>`+"\n",
+		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="12" fill="%s">%s</text>`+"\n",
+			xEnd-60, y, fontMono, theme.Muted, html.EscapeString(formatBytes(lang.Bytes)))
+		fmt.Fprintf(&b, `  <text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="12.5" font-weight="500" fill="%s">%.1f%%</text>`+"\n",
 			xEnd, y, fontMono, theme.Text, lang.Percent)
 	}
 

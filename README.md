@@ -1,12 +1,12 @@
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/oc.webp" />
-  <img align="right" width="188" src="./assets/empty.svg" alt="Kisechan OC" />
+  <img align="right" width="175" src="./assets/empty.svg" alt="Kisechan OC" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/profile-light.svg" />
-  <img width="640" src="./assets/generated/profile-light.svg" alt="Kisechan GitHub Metrics" />
+  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan GitHub Metrics" />
 </picture>
 
 <p>
