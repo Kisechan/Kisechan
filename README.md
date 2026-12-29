@@ -6,12 +6,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/generated/profile-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/generated/profile-light.svg" />
-  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,291 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (398 KB), C++ 6.9% (342 KB), Astro 4.6% (230 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)" />
+  <img width="580" src="./assets/generated/profile-light.svg" alt="Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-29): 178 Stars, 1,268 Commits (one year), 54 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (398 KB), C++ 6.9% (342 KB), Astro 4.7% (234 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)" />
 </picture>
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/section-contributions-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/section-contributions-light.svg" /><img width="580" src="./assets/generated/section-contributions-light.svg" alt="Contributions" /></picture><br />
-  <a href="https://github.com/maboloshi/github-chinese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-github-chinese-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-github-chinese-light.svg" /><img width="580" src="./assets/generated/repo-github-chinese-light.svg" alt="maboloshi/github-chinese (JavaScript, 42.8k stars)" /></picture></a><br />
+  <a href="https://github.com/maboloshi/github-chinese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-github-chinese-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-github-chinese-light.svg" /><img width="580" src="./assets/generated/repo-github-chinese-light.svg" alt="maboloshi/github-chinese (JavaScript, 42.9k stars)" /></picture></a><br />
   <a href="https://github.com/userElaina/Open-JLU"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/generated/repo-open-jlu-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/generated/repo-open-jlu-light.svg" /><img width="580" src="./assets/generated/repo-open-jlu-light.svg" alt="userElaina/Open-JLU (Markdown, 550 stars)" /></picture></a>
 </p>
 

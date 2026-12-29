@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="430" viewBox="0 0 580 430" role="img" aria-labelledby="profile-title profile-desc">
   <title id="profile-title">KISECHAN GitHub Metrics</title>
-  <desc id="profile-desc">Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-28): 178 Stars, 1,291 Commits (one year), 46 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (398 KB), C++ 6.9% (342 KB), Astro 4.6% (230 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)</desc>
+  <desc id="profile-desc">Kisechan (JLU SE &#39;23 → SJTU SAI &#39;27) | Embodied Intelligence, Multimodal Learning, Systems | Stack: Rust, Go, TypeScript, Python, Typst | GitHub Metrics (updated 2026-12-29): 178 Stars, 1,268 Commits (one year), 54 PRs &amp; Reviews, 11 Contributed repos | Top Languages: Python 47.4% (2.31 MB), Rust 15.6% (778 KB), TypeScript 8.0% (398 KB), C++ 6.9% (342 KB), Astro 4.7% (234 KB), JavaScript 3.9% (195 KB), Go 3.1% (157 KB), Typst 3.0% (150 KB)</desc>
   <line x1="0" y1="1" x2="580" y2="1" stroke="#302F3B" stroke-width="1"/>
   <rect x="0" y="0" width="54" height="2.5" fill="#D8BFFF"/>
   <text x="0" y="30" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.6" fill="#D8BFFF">KISECHAN<tspan fill="#B7B3C2" font-weight="400"> // METRICS</tspan></text>
-  <text x="580" y="30" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.8" fill="#B7B3C2">UPDATED 2026-12-28</text>
+  <text x="580" y="30" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.8" fill="#B7B3C2">UPDATED 2026-12-29</text>
   <text x="0" y="68" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#EDEDED">JLU SE &#39;23 → SJTU SAI &#39;27</text>
   <text x="0" y="95" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#C9C9C9">Embodied Intelligence, Multimodal Learning, Systems</text>
   <text x="0" y="121" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" fill="#B7B3C2">Rust  /  Go  /  TypeScript  /  Python  /  Typst</text>
@@ -15,23 +15,23 @@
   <text x="0" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#B7B3C2">TOTAL STARS</text>
   <text x="0" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#EDEDED">178</text>
   <text x="128" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#B7B3C2">COMMITS (ONE YEAR)</text>
-  <text x="128" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#D8BFFF">1,291</text>
+  <text x="128" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#D8BFFF">1,268</text>
   <text x="326" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#B7B3C2">PRS &amp; REVIEWS</text>
-  <text x="326" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#EDEDED">46</text>
+  <text x="326" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#EDEDED">54</text>
   <text x="472" y="178" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8" fill="#B7B3C2">CONTRIBUTED</text>
   <text x="472" y="218" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#EDEDED">11</text>
   <line x1="0" y1="244" x2="580" y2="244" stroke="#302F3B" stroke-width="1"/>
   <text x="0" y="269" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.0" fill="#B7B3C2">TOP LANGUAGES</text>
   <text x="580" y="269" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.6" fill="#B7B3C2">OWNED &amp; ORG REPOS</text>
   <rect x="0" y="284" width="580" height="5" fill="#262530"/>
-  <rect x="0.0" y="284" width="273.5" height="5" fill="#3572A5"/>
-  <rect x="275.0" y="284" width="89.1" height="5" fill="#dea584"/>
-  <rect x="365.5" y="284" width="44.8" height="5" fill="#3178c6"/>
-  <rect x="411.9" y="284" width="38.4" height="5" fill="#f34b7d"/>
-  <rect x="451.7" y="284" width="25.3" height="5" fill="#ff5a03"/>
-  <rect x="478.5" y="284" width="21.2" height="5" fill="#f1e05a"/>
-  <rect x="501.2" y="284" width="16.7" height="5" fill="#00ADD8"/>
-  <rect x="519.5" y="284" width="17.5" height="5" fill="#239dad"/>
+  <rect x="0.0" y="284" width="273.3" height="5" fill="#3572A5"/>
+  <rect x="274.8" y="284" width="89.0" height="5" fill="#dea584"/>
+  <rect x="365.3" y="284" width="44.8" height="5" fill="#3178c6"/>
+  <rect x="411.6" y="284" width="38.3" height="5" fill="#f34b7d"/>
+  <rect x="451.4" y="284" width="25.7" height="5" fill="#ff5a03"/>
+  <rect x="478.6" y="284" width="21.2" height="5" fill="#f1e05a"/>
+  <rect x="501.3" y="284" width="16.7" height="5" fill="#00ADD8"/>
+  <rect x="519.5" y="284" width="17.4" height="5" fill="#239dad"/>
   <rect x="538.4" y="284" width="41.6" height="5" fill="#302F3B"/>
   <line x1="290" y1="306" x2="290" y2="408" stroke="#302F3B" stroke-width="1"/>
   <rect x="0" y="311" width="8" height="8" fill="#3572A5"/>
@@ -52,8 +52,8 @@
   <text x="580" y="347" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#C9C9C9">6.9%</text>
   <rect x="0" y="367" width="8" height="8" fill="#ff5a03"/>
   <text x="16" y="375" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#C9C9C9">Astro</text>
-  <text x="212" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#B7B3C2">230 KB</text>
-  <text x="272" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#C9C9C9">4.6%</text>
+  <text x="212" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#B7B3C2">234 KB</text>
+  <text x="272" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#C9C9C9">4.7%</text>
   <rect x="308" y="367" width="8" height="8" fill="#f1e05a"/>
   <text x="324" y="375" font-family="Avenir Next, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#C9C9C9">JavaScript</text>
   <text x="520" y="375" text-anchor="end" font-family="'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#B7B3C2">195 KB</text>
